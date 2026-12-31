@@ -11,6 +11,13 @@
       "26.0": 71.7
     },
     "peak": "26.0",
+    "best": {
+      "version": "26.0",
+      "score": 71.7,
+      "glb": "Floyd-v26.glb",
+      "gif": "Floyd-v26.gif",
+      "sheet": "Floyd-v26.png"
+    },
     "v26": [
       {
         "file": "Floyd-v26.glb",
@@ -21,6 +28,11 @@
         "file": "Floyd-v26.png",
         "sha256": "7f1356783f6a608a37388e47393a831320dfa5dc838037c17a144f680949d503",
         "bytes": 854249
+      },
+      {
+        "file": "Floyd-v26.gif",
+        "sha256": "826355db500ad9aa1055587a20819edcf0b704817ca4f22fa180809d010a1c3f",
+        "bytes": 2543434
       }
     ],
     "historical_v8_3": [
@@ -48,6 +60,13 @@
       "26.0": 69.8
     },
     "peak": "26.0",
+    "best": {
+      "version": "26.0",
+      "score": 69.8,
+      "glb": "Vance-v26.glb",
+      "gif": "Vance-v26.gif",
+      "sheet": "Vance-v26.png"
+    },
     "v26": [
       {
         "file": "Vance-v26.glb",
@@ -58,6 +77,11 @@
         "file": "Vance-v26.png",
         "sha256": "9d311a5c33c3a194657457a49df727c361b450e7834cf8b5fdb96a0d9f198774",
         "bytes": 974352
+      },
+      {
+        "file": "Vance-v26.gif",
+        "sha256": "b3f4dddba48728b75e556b86609d1032f4e0d587d1345bb71685ed7b5a0a2399",
+        "bytes": 2698607
       }
     ],
     "historical_v8_3": [
@@ -85,6 +109,30 @@
       "26.0": 65.0
     },
     "peak": "24.1",
+    "best": {
+      "version": "24.1",
+      "score": 66.5,
+      "glb": "Epstein-v24.1.glb",
+      "gif": "Epstein-v24.1.gif",
+      "sheet": "Epstein-v24.1.png"
+    },
+    "v24_1": [
+      {
+        "file": "Epstein-v24.1.glb",
+        "sha256": "7d0e120182abdede2baa09312b664d37307f8f3888935d4a4536b279f837509d",
+        "bytes": 17697448
+      },
+      {
+        "file": "Epstein-v24.1.png",
+        "sha256": "6ea1e0e8b1f31c734de59d4dbb1f6e2bb4561d96658d07af1a612122b6dd447e",
+        "bytes": 869175
+      },
+      {
+        "file": "Epstein-v24.1.gif",
+        "sha256": "f3b201b298574fc2576f9a51985926125511e9c450383cb2469c3c8a7242178c",
+        "bytes": 2513133
+      }
+    ],
     "v26": [
       {
         "file": "Epstein-v26.glb",
@@ -108,15 +156,7 @@
         "sha256": "652ab3c6834008ba0d00e581351b4a065937bbc79721da40e03b3a35b2223a7b",
         "bytes": 2071429
       }
-    ],
-    "v24_1": {
-      "sheet": {
-        "file": "Epstein-v24.1.png",
-        "sha256": "6ea1e0e8b1f31c734de59d4dbb1f6e2bb4561d96658d07af1a612122b6dd447e",
-        "bytes": 869175
-      },
-      "missing_glb_sha256": "7d0e120182abdede2baa09312b664d37307f8f3888935d4a4536b279f837509d"
-    }
+    ]
   },
   {
     "name": "Trump",
@@ -130,6 +170,30 @@
       "26.0": 68.5
     },
     "peak": "24.1",
+    "best": {
+      "version": "24.1",
+      "score": 69.0,
+      "glb": "Trump-v24.1.glb",
+      "gif": "Trump-v24.1.gif",
+      "sheet": "Trump-v24.1.png"
+    },
+    "v24_1": [
+      {
+        "file": "Trump-v24.1.glb",
+        "sha256": "5ca758576e3646f1fdc15e3704504a2c7fa4a139fe3494687f1e8e069aa5eece",
+        "bytes": 17873928
+      },
+      {
+        "file": "Trump-v24.1.png",
+        "sha256": "49cce4f634101c451a36dad1a574bdccfe6189dfe246f488f4b2dc7034694e6e",
+        "bytes": 878374
+      },
+      {
+        "file": "Trump-v24.1.gif",
+        "sha256": "75b064efe8d46c0add14e0371011f274aed2600a982f66592611159fceeefe84",
+        "bytes": 2482787
+      }
+    ],
     "v26": [
       {
         "file": "Trump-v26.glb",
@@ -153,15 +217,7 @@
         "sha256": "df471d2dd8d8169adcd7bcaead63185758c61e38f91eec496da66e4d2d66eac5",
         "bytes": 2063620
       }
-    ],
-    "v24_1": {
-      "sheet": {
-        "file": "Trump-v24.1.png",
-        "sha256": "49cce4f634101c451a36dad1a574bdccfe6189dfe246f488f4b2dc7034694e6e",
-        "bytes": 878374
-      },
-      "missing_glb_sha256": "5ca758576e3646f1fdc15e3704504a2c7fa4a139fe3494687f1e8e069aa5eece"
-    }
+    ]
   },
   {
     "name": "Kirk",
@@ -175,6 +231,13 @@
       "26.0": 70.9
     },
     "peak": "26.0",
+    "best": {
+      "version": "26.0",
+      "score": 70.9,
+      "glb": "Kirk-v26.glb",
+      "gif": "Kirk-v26.gif",
+      "sheet": "Kirk-v26.png"
+    },
     "v26": [
       {
         "file": "Kirk-v26.glb",
@@ -185,6 +248,11 @@
         "file": "Kirk-v26.png",
         "sha256": "8bdacd0786be6615e3471d4578ed98088ef92b285810e920eb92037a2223d4f7",
         "bytes": 909373
+      },
+      {
+        "file": "Kirk-v26.gif",
+        "sha256": "d947bf6ce70d6846af54d1080a18266e1e31d0c6c5ee3d1b4a892d91ef55b21b",
+        "bytes": 2555607
       }
     ],
     "historical_v8_3": [
